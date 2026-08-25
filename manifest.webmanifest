@@ -1,0 +1,21 @@
+{
+  "name": "Get home",
+  "short_name": "Get home",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12243f",
+  "theme_color": "#12243f",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
