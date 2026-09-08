@@ -2,7 +2,6 @@
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-display: "DIN Alternate", Bahnschrift, var(--font);
 
-  /* Four sizes, round numbers, nothing between them. Bigger set kicks in on wider screens. */
   --t-sm: 14px;
   --t-md: 16px;
   --t-lg: 24px;
@@ -51,8 +50,6 @@
     --late-fill: #ff453a;
     --tint: #9ab8e0;
     --on-tint: #12243f;
-    --bar: #12243f;
-    --bar-text: #fff;
   }
 }
 
@@ -79,7 +76,6 @@ header {
   color: var(--bar-text);
 }
 
-/* The app icon's glyph, taking the bar's colour: the badge behind it would be navy on navy. */
 .brand { display: flex; align-items: center; gap: 0.65rem; min-width: 0; }
 .mark { flex: none; }
 
@@ -99,7 +95,6 @@ h1 { margin: 0; font-family: var(--font-display); font-size: var(--t-lg); letter
   color: var(--bar-text);
 }
 
-/* Names the mode you are in: a place, not a status line. */
 .mode {
   margin: 0;
   padding: 0.9rem 1rem;
@@ -146,7 +141,6 @@ h1 { margin: 0; font-family: var(--font-display); font-size: var(--t-lg); letter
 .row.soon::before { background: var(--soon-fill); }
 .row.late::before { background: var(--late-fill); }
 
-/* Label above number, so the slot reads as a sentence: "Departs in / 13 min". */
 .lead {
   grid-area: lead;
   padding-right: 0.5rem;
@@ -207,8 +201,6 @@ footer {
 a { color: var(--tint); }
 
 .empty { margin: 2rem 1rem; color: var(--muted); }
-
-/* ---- config form: two type sizes, one box height, one button shape ---- */
 
 .panel { padding: 1rem 1rem 1.5rem; }
 .panel > * { margin: 0 0 1.25rem; }
